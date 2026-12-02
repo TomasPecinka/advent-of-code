@@ -6,7 +6,7 @@ public static class Day1
     {
         var frequencies = new Dictionary<int, int>(); // (ID, frequency) KV pair
 
-        foreach (var line in File.ReadLines("Challenges/input.txt"))
+        foreach (var line in File.ReadLines("Challenges/input_day1.txt"))
         {
             if (string.IsNullOrWhiteSpace(line))
                 continue;

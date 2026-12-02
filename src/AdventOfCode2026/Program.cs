@@ -1,5 +1,6 @@
-﻿using AdventOfCode2026.Days;
+﻿using AdventOfCode2026.Challenges;
+using AdventOfCode2026.Days;
 
-var result = Day1.Solve();
-Console.WriteLine(result.MostCommonProduct);
-Console.WriteLine(result.LeastCommonProduct);
+Console.WriteLine($"Day 1:\t{Day1.Solve()}");
+
+Console.WriteLine($"Day 2:\t{Day2.Solve()}");
