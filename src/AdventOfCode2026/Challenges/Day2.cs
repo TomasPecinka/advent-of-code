@@ -11,8 +11,7 @@ public static class Day2
 
         int distance = CalculateDistance(robotProgram);
 
-        int longerDistance = CalculateDistance(robotProgram
-            .OrderBy(c => ReverseOrderWaypoints.IndexOf(c)));
+        int longerDistance = CalculateDistance(robotProgram.OrderBy(c => ReverseOrderWaypoints.IndexOf(c)));
 
         return (distance, longerDistance);
     }

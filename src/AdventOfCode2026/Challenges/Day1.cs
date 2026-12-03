@@ -1,4 +1,4 @@
-﻿namespace AdventOfCode2026.Days;
+﻿namespace AdventOfCode2026.Challenges;
 
 public static class Day1
 {
