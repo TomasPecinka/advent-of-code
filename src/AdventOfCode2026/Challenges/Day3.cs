@@ -1,6 +1,5 @@
 ﻿namespace AdventOfCode2026.Challenges;
 
-
 public static class Day3
 {
     private const char Tree = '#';
