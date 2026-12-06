@@ -9,3 +9,5 @@ Console.WriteLine($"Day 3:\t{Day3.Solve()}");
 Console.WriteLine($"Day 4:\t{Day4.Solve()}");
 
 Console.WriteLine($"Day 5:\t{Day5.Solve()}");
+
+Console.WriteLine($"Day 6:\t{Day6.Solve()}");
