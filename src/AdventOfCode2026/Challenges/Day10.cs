@@ -37,7 +37,6 @@ public static class Day10
     }
 
     // part one
-
     private static long CalculateMinimumInstructions(RobotMaze[] robots)
     {
         long result = 0;
@@ -49,7 +48,6 @@ public static class Day10
     }
 
     // part two
-
     private static int CalculateMinimumBroadcastInstructions(RobotMaze[] robots)
     {
         var patterns = BuildPatterns(robots);

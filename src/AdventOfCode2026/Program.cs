@@ -14,8 +14,10 @@ Console.WriteLine($"Day 6:\t{Day6.Solve()}");
 
 Console.WriteLine($"Day 7:\t{Day7.Solve()}");
 
-Console.WriteLine($"Day 8:\t{Day8.Solve()}");
+//Console.WriteLine($"Day 8:\t{Day8.Solve()}");
 
-Console.WriteLine($"Day 9:\t{Day9.Solve()}");
+//Console.WriteLine($"Day 9:\t{Day9.Solve()}");
 
-Console.WriteLine($"Day 10:\t{Day10.Solve()}");
+//Console.WriteLine($"Day 10:\t{Day10.Solve()}");
+
+Console.WriteLine($"Day 11:\t{Day11.Solve()}");
